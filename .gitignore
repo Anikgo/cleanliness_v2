@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+venv/
+env/
+.env
+*.egg
+
+# Output
+cleanliness_output/
+*.tmp
+
+# Local config (copy from parle.example.json)
+config/parle.json
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store

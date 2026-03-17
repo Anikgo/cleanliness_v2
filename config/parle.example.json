@@ -1,0 +1,18 @@
+{
+  "tenant_id": "parle",
+  "project_id": "699fde59c42eaf9f056b0738",
+  "cameras": {
+    "cam_06": { "rtsp_url": "rtsp://..." },
+    "cam_07": { "rtsp_url": "rtsp://..." },
+    "cam_11": { "rtsp_url": "rtsp://..." },
+    "cam_16": { "rtsp_url": "rtsp://..." },
+    "cam_18": { "rtsp_url": "rtsp://..." },
+    "cam_25": { "rtsp_url": "rtsp://..." },
+    "cam_26": { "rtsp_url": "rtsp://..." },
+    "cam_28": { "rtsp_url": "rtsp://..." },
+    "cam_29": { "rtsp_url": "rtsp://..." },
+    "cam_30": { "rtsp_url": "rtsp://..." },
+    "cam_31": { "rtsp_url": "rtsp://..." },
+    "cam_32": { "rtsp_url": "rtsp://..." }
+  }
+}
